@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Explore Schemes | SchemeBridge</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+
+<body>
+
+<div class="container py-5">
+
+    <h1 class="text-center mb-2">Explore Government Schemes</h1>
+
+    <p class="text-center text-muted mb-4">
+        Discover government schemes available across India.
+    </p>
+
+    <!-- Search and Filters -->
+
+    <form method="GET" action="{{ url_for('main.explore') }}"
+          class="row g-3 mb-5">
+
+        <div class="col-md-5">
+            <input type="text"
+                   name="search"
+                   class="form-control"
+                   placeholder="Search schemes..."
+                   value="{{ search }}">
+        </div>
+
+        <div class="col-md-3">
+            <select name="category" class="form-select">
+
+                <option value="">All Categories</option>
+
+                {% for cat in ['Agriculture', 'Education', 'Healthcare'] %}
+                    <option value="{{ cat }}"
+                        {% if selected_category == cat %}selected{% endif %}>
+                        {{ cat }}
+                    </option>
+                {% endfor %}
+
+            </select>
+        </div>
+
+        <div class="col-md-2">
+            <select name="government_type" class="form-select">
+
+                <option value="">All Governments</option>
+
+                <option value="Central"
+                    {% if selected_government_type == 'Central' %}selected{% endif %}>
+                    Central
+                </option>
+
+                <option value="State"
+                    {% if selected_government_type == 'State' %}selected{% endif %}>
+                    State
+                </option>
+
+            </select>
+        </div>
+
+        <div class="col-md-2">
+            <button type="submit" class="btn btn-primary w-100">
+                Search
+            </button>
+        </div>
+
+    </form>
+
+
+    <!-- Scheme Cards -->
+
+    <div class="row g-4">
+
+        {% for scheme in schemes %}
+
+        <div class="col-md-6 col-lg-4">
+
+            <div class="card h-100 shadow-sm">
+
+                <div class="card-body">
+
+                    <span class="badge bg-success mb-3">
+                        {{ scheme.category or 'General' }}
+                    </span>
+
+                    <h5 class="card-title">
+                        {{ scheme.scheme_name }}
+                    </h5>
+
+                    <p class="text-muted small">
+                        {{ scheme.department or 'Government Department' }}
+                    </p>
+
+                    <p class="card-text">
+                        {{ scheme.description or 'No description available.' }}
+                    </p>
+
+                    <hr>
+
+                    <p>
+                        <strong>Benefits:</strong><br>
+                        {{ scheme.benefits or 'Details not available.' }}
+                    </p>
+
+                    <p class="small">
+                        <strong>Government:</strong>
+                        {{ scheme.government_type or 'Not specified' }}
+                    </p>
+
+                    {% if scheme.official_url %}
+                    <a href="{{ scheme.official_url }}"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       class="btn btn-outline-primary">
+                        Official Website
+                    </a>
+                    {% endif %}
+
+                </div>
+
+            </div>
+
+        </div>
+
+        {% else %}
+
+        <div class="col-12 text-center">
+
+            <h4>No schemes found!</h4>
+
+            <p class="text-muted">
+                Try changing your search or filters.
+            </p>
+
+        </div>
+
+        {% endfor %}
+
+    </div>
+
+</div>
+
+</body>
+</html>

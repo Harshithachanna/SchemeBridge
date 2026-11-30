@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Government Scheme Gap Analyzer</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white sticky-top">
+
+    <div class="container">
+
+        <a class="navbar-brand" href="/">
+            <div class="brand-icon">
+                <i class="bi bi-bank"></i>
+            </div>
+
+            <div>
+                <span class="brand-title">Scheme<span>Bridge</span></span>
+                <small>Government Scheme Gap Analyzer</small>
+            </div>
+        </a>
+
+        <button class="navbar-toggler" type="button"
+                data-bs-toggle="collapse" data-bs-target="#navbarMenu">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMenu">
+
+            <ul class="navbar-nav mx-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link active" href="#home">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#schemes">Explore Schemes</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#categories">Categories</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#how-it-works">How It Works</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="#about">About</a>
+                </li>
+
+            </ul>
+
+            <div class="nav-buttons">
+
+                <a href="/login" class="btn btn-outline-primary">
+                    Login
+                </a>
+
+                <a href="/register" class="btn btn-primary">
+                    Get Started
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</nav>
+
+
+<!-- HERO SECTION -->
+
+<section class="hero-section" id="home">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <span class="hero-tag">
+                    <i class="bi bi-patch-check-fill"></i>
+                    Your Benefits, Your Rights
+                </span>
+
+                <h1>
+                    Discover Government Schemes
+                    <span>Made for You.</span>
+                </h1>
+
+                <p class="hero-description">
+
+                    Find government welfare schemes you may be eligible for.
+                    Check your eligibility, discover missed benefits and
+                    reach official application portals — all in one place.
+
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="/register" class="btn btn-primary btn-lg">
+
+                        Find Schemes for Me
+
+                        <i class="bi bi-arrow-right"></i>
+
+                    </a>
+
+                    <a href="#schemes" class="btn btn-outline-primary btn-lg">
+
+                        Explore Schemes
+
+                    </a>
+
+                </div>
+
+                <div class="hero-trust">
+
+                    <i class="bi bi-shield-check"></i>
+
+                    Personalized Discovery | Verified Sources | Easy Access
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-6">
+
+                <div class="hero-visual">
+
+                    <div class="visual-card main-visual">
+
+                        <div class="visual-icon">
+                            <i class="bi bi-person-check"></i>
+                        </div>
+
+                        <h4>Find Benefits You May Qualify For</h4>
+
+                        <p>
+                            Your profile. Our eligibility engine.
+                            Relevant government schemes.
+                        </p>
+
+                        <div class="visual-progress">
+
+                            <div class="progress">
+
+                                <div class="progress-bar"
+                                     style="width:75%">
+                                </div>
+
+                            </div>
+
+                            <small>Personalized discovery</small>
+
+                        </div>
+
+                    </div>
+
+                    <div class="floating-card">
+
+                        <i class="bi bi-check-circle-fill"></i>
+
+                        <div>
+                            <strong>Smart Matching</strong>
+                            <small>Profile-based discovery</small>
+                        </div>
+
+                    </div>
+
+                    <div class="floating-card floating-bottom">
+
+                        <i class="bi bi-globe2"></i>
+
+                        <div>
+                            <strong>Official Portals</strong>
+                            <small>Direct application links</small>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- STATISTICS -->
+
+<section class="statistics-section">
+
+    <div class="container">
+
+        <div class="row text-center">
+
+            <div class="col-md-3 col-6 stat-item">
+
+                <i class="bi bi-collection"></i>
+
+                <h3>Central</h3>
+
+                <p>Government Schemes</p>
+
+            </div>
+
+            <div class="col-md-3 col-6 stat-item">
+
+                <i class="bi bi-geo-alt"></i>
+
+                <h3>State</h3>
+
+                <p>Government Schemes</p>
+
+            </div>
+
+            <div class="col-md-3 col-6 stat-item">
+
+                <i class="bi bi-person-check"></i>
+
+                <h3>Personalized</h3>
+
+                <p>Eligibility Matching</p>
+
+            </div>
+
+            <div class="col-md-3 col-6 stat-item">
+
+                <i class="bi bi-link-45deg"></i>
+
+                <h3>Official</h3>
+
+                <p>Application Portals</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- SEARCH SECTION -->
+
+<section class="search-section" id="schemes">
+
+    <div class="container">
+
+        <div class="section-heading text-center">
+
+            <span>SCHEME DISCOVERY</span>
+
+            <h2>Explore Government Schemes</h2>
+
+            <p>
+                Search for welfare schemes by name, department or category.
+            </p>
+
+        </div>
+
+        <div class="search-box">
+
+            <i class="bi bi-search"></i>
+
+            <input type="text"
+                   id="schemeSearch"
+                   placeholder="Search schemes, departments or benefits...">
+
+            <button onclick="searchSchemes()">
+                Search
+            </button>
+
+        </div>
+
+
+        <!-- FILTER CATEGORIES -->
+
+        <div class="category-filters">
+
+            <button class="filter-btn active" data-filter="all">
+                All Schemes
+            </button>
+
+            <button class="filter-btn" data-filter="education">
+                Education
+            </button>
+
+            <button class="filter-btn" data-filter="agriculture">
+                Agriculture
+            </button>
+
+            <button class="filter-btn" data-filter="healthcare">
+                Healthcare
+            </button>
+
+            <button class="filter-btn" data-filter="women">
+                Women & Child
+            </button>
+
+            <button class="filter-btn" data-filter="housing">
+                Housing
+            </button>
+
+        </div>
+
+
+        <!-- SCHEME CARDS -->
+
+        <div class="row g-4" id="schemeContainer">
+
+
+            <div class="col-lg-4 col-md-6 scheme-item"
+                 data-category="agriculture">
+
+                <div class="scheme-card">
+
+                    <div class="scheme-icon agriculture-icon">
+                        <i class="bi bi-flower1"></i>
+                    </div>
+
+                    <span class="scheme-type">
+                        Central Government
+                    </span>
+
+                    <h5>PM-KISAN</h5>
+
+                    <p>
+                        A government income support scheme for
+                        eligible landholding farmer families.
+                    </p>
+
+                    <div class="scheme-footer">
+
+                        <span>Agriculture</span>
+
+                        <a href="#how-it-works">
+                            View Details
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-4 col-md-6 scheme-item"
+                 data-category="education">
+
+                <div class="scheme-card">
+
+                    <div class="scheme-icon education-icon">
+                        <i class="bi bi-mortarboard"></i>
+                    </div>
+
+                    <span class="scheme-type">
+                        Central Government
+                    </span>
+
+                    <h5>National Scholarship Portal</h5>
+
+                    <p>
+                        Discover scholarship opportunities
+                        offered through participating government schemes.
+                    </p>
+
+                    <div class="scheme-footer">
+
+                        <span>Education</span>
+
+                        <a href="https://scholarships.gov.in/"
+                           target="_blank" rel="noopener noreferrer">
+
+                            Official Portal
+
+                            <i class="bi bi-box-arrow-up-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-4 col-md-6 scheme-item"
+                 data-category="healthcare">
+
+                <div class="scheme-card">
+
+                    <div class="scheme-icon health-icon">
+                        <i class="bi bi-heart-pulse"></i>
+                    </div>
+
+                    <span class="scheme-type">
+                        Central Government
+                    </span>
+
+                    <h5>Ayushman Bharat PM-JAY</h5>
+
+                    <p>
+                        Health coverage for eligible beneficiary
+                        families under the scheme.
+                    </p>
+
+                    <div class="scheme-footer">
+
+                        <span>Healthcare</span>
+
+                        <a href="https://pmjay.gov.in/"
+                           target="_blank" rel="noopener noreferrer">
+
+                            Official Portal
+
+                            <i class="bi bi-box-arrow-up-right"></i>
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-4 col-md-6 scheme-item"
+                 data-category="women">
+
+                <div class="scheme-card">
+
+                    <div class="scheme-icon women-icon">
+                        <i class="bi bi-person-hearts"></i>
+                    </div>
+
+                    <span class="scheme-type">
+                        Central Government
+                    </span>
+
+                    <h5>PM Matru Vandana Yojana</h5>
+
+                    <p>
+                        Maternity benefit support for eligible
+                        women under applicable scheme conditions.
+                    </p>
+
+                    <div class="scheme-footer">
+
+                        <span>Women & Child</span>
+
+                        <a href="#how-it-works">
+                            View Details
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-lg-4 col-md-6 scheme-item"
+                 data-category="housing">
+
+                <div class="scheme-card">
+
+                    <div class="scheme-icon housing-icon">
+                        <i class="bi bi-house"></i>
+                    </div>
+
+                    <span class="scheme-type">
+                        Government Scheme
+                    </span>
+
+                    <h5>Pradhan Mantri Awas Yojana</h5>
+
+                    <p>
+                        Housing assistance for eligible beneficiaries
+                        under applicable PMAY guidelines.
+                    </p>
+
+                    <div class="scheme-footer">
+
+                        <span>Housing</span>
+
+                        <a href="#how-it-works">
+                            View Details
+                            <i class="bi bi-arrow-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </div>
+
+        <div class="text-center mt-5">
+
+            <a href="/explore" class="btn btn-outline-primary btn-lg">
+
+                Explore All Schemes
+
+                <i class="bi bi-arrow-right"></i>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- HOW IT WORKS -->
+
+<section class="how-section" id="how-it-works">
+
+    <div class="container">
+
+        <div class="section-heading text-center">
+
+            <span>SIMPLE PROCESS</span>
+
+            <h2>How Does It Work?</h2>
+
+            <p>
+                Discover your government benefits in four simple steps.
+            </p>
+
+        </div>
+
+
+        <div class="row g-4">
+
+            <div class="col-md-3">
+
+                <div class="step-card">
+
+                    <div class="step-number">01</div>
+
+                    <i class="bi bi-person-plus"></i>
+
+                    <h5>Create Account</h5>
+
+                    <p>
+                        Register and provide your basic information.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-3">
+
+                <div class="step-card">
+
+                    <div class="step-number">02</div>
+
+                    <i class="bi bi-clipboard-check"></i>
+
+                    <h5>Check Eligibility</h5>
+
+                    <p>
+                        Our rule-based engine evaluates your profile.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-3">
+
+                <div class="step-card">
+
+                    <div class="step-number">03</div>
+
+                    <i class="bi bi-search-heart"></i>
+
+                    <h5>Discover Schemes</h5>
+
+                    <p>
+                        Explore relevant schemes and benefit gaps.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="col-md-3">
+
+                <div class="step-card">
+
+                    <div class="step-number">04</div>
+
+                    <i class="bi bi-box-arrow-up-right"></i>
+
+                    <h5>Apply Online</h5>
+
+                    <p>
+                        Visit the official government application portal.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="about-section" id="about">
+
+    <div class="container">
+
+        <div class="row align-items-center">
+
+            <div class="col-lg-6">
+
+                <span class="about-tag">ABOUT OUR PLATFORM</span>
+
+                <h2>
+                    Bridging the Gap Between
+                    Citizens and Government Benefits.
+                </h2>
+
+                <p>
+                    Government Scheme Gap Analyzer is designed to
+                    simplify access to welfare schemes through
+                    personalized eligibility matching.
+                </p>
+
+                <p>
+                    Our platform identifies potentially eligible
+                    schemes that citizens may not have enrolled in,
+                    helping them discover relevant benefits and
+                    reach official application portals.
+                </p>
+
+                <a href="/register" class="btn btn-primary">
+                    Get Started
+                </a>
+
+            </div>
+
+            <div class="col-lg-6">
+
+                <div class="about-visual">
+
+                    <i class="bi bi-people-fill"></i>
+
+                    <h3>Technology for Social Welfare</h3>
+
+                    <p>
+                        Making government scheme discovery
+                        simpler and more accessible.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+    <div class="container">
+
+        <div class="row">
+
+            <div class="col-md-6">
+
+                <h4>
+                    <i class="bi bi-bank"></i>
+                    SchemeBridge
+                </h4>
+
+                <p>
+                    Government Scheme Gap Analyzer
+                </p>
+
+                <small>
+                    A citizen-focused scheme discovery platform.
+                </small>
+
+            </div>
+
+
+            <div class="col-md-3">
+
+                <h6>Quick Links</h6>
+
+                <a href="/">Home</a>
+                <a href="#schemes">Explore Schemes</a>
+                <a href="#about">About Us</a>
+
+            </div>
+
+
+            <div class="col-md-3">
+
+                <h6>Account</h6>
+
+                <a href="/login">Login</a>
+                <a href="/register">Register</a>
+
+            </div>
+
+        </div>
+
+        <hr>
+
+        <p class="copyright">
+            © 2026 Government Scheme Gap Analyzer.
+            Academic Project.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<!-- Bootstrap JS -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+
+</body>
+</html>
